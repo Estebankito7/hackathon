@@ -1,0 +1,39 @@
+# Python virtual environment internals (keep api/ and frontend/ inside venv/)
+venv/Lib/
+venv/Include/
+venv/Scripts/
+venv/pyvenv.cfg
+
+# Node modules
+node_modules/
+
+# Environment variables (contains API keys)
+.env
+*.env
+.env.local
+.env.production
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+uvicorn_*.txt
+uv_*.txt
